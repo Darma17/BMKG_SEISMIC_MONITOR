@@ -826,3 +826,49 @@ Mem:            3921        1163        1916          11        1082        2758
 -- ukuran folder data --
 1.6M	/home/darma/mini_project/data
 
+=== 2026-12-12 17:30:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3208    3207 darma     0.2  0.0  3472       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1721 darma     4.5  7.4 gnome-shell
+   1819 darma     2.9  4.6 gnome-software
+   1165 root      2.4  2.6 packagekitd
+   2578 darma     0.6  1.3 gnome-terminal-
+   1958 darma     0.4  0.7 ibus-extension-
+-- top: ringkasan sistem --
+top - 17:30:05 up 8 min,  1 user,  load average: 0.16, 0.29, 0.23
+Tasks: 201 total,   2 running, 199 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,   1798.4 free,   1275.9 used,   1085.5 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2646.0 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1276        1798          10        1085        2645
+-- ukuran folder data --
+1.7M	/home/darma/mini_project/data
+
+=== 2026-12-12 17:35:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3610    3607 darma     0.3  0.0  3488       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1721 darma     4.5  7.4 gnome-shell
+   1819 darma     2.0  6.0 gnome-software
+   1165 root      1.8  1.5 packagekitd
+   2578 darma     0.6  1.3 gnome-terminal-
+   1794 darma     0.5  0.2 ibus-daemon
+-- top: ringkasan sistem --
+top - 17:35:04 up 13 min,  1 user,  load average: 0.34, 0.25, 0.22
+Tasks: 200 total,   1 running, 199 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  2.4 sy,  0.0 ni, 97.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,   1705.9 free,   1361.9 used,   1092.0 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2560.0 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1361        1705          10        1092        2560
+-- ukuran folder data --
+1.8M	/home/darma/mini_project/data
+

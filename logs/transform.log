@@ -202,3 +202,15 @@
 [2026-12-12 17:25:03] OK    gempadirasakan diubah ke baris CSV (kategori dirasakan)
 [2026-12-12 17:25:03] OK    CSV bersih: /home/darma/mini_project/data/clean/2026-12-12/gempa.csv (31 baris data)
 [2026-12-12 17:25:03] ===== transform selesai tanpa masalah =====
+[2026-12-12 17:30:03] ===== memulai transform =====
+[2026-12-12 17:30:03] OK    autogempa diubah ke baris CSV (kategori terbaru)
+[2026-12-12 17:30:03] OK    gempaterkini diubah ke baris CSV (kategori m5plus)
+[2026-12-12 17:30:03] OK    gempadirasakan diubah ke baris CSV (kategori dirasakan)
+[2026-12-12 17:30:03] OK    CSV bersih: /home/darma/mini_project/data/clean/2026-12-12/gempa.csv (31 baris data)
+[2026-12-12 17:30:03] ===== transform selesai tanpa masalah =====
+[2026-12-12 17:35:03] ===== memulai transform =====
+[2026-12-12 17:35:03] OK    autogempa diubah ke baris CSV (kategori terbaru)
+[2026-12-12 17:35:03] OK    gempaterkini diubah ke baris CSV (kategori m5plus)
+[2026-12-12 17:35:03] OK    gempadirasakan diubah ke baris CSV (kategori dirasakan)
+[2026-12-12 17:35:03] OK    CSV bersih: /home/darma/mini_project/data/clean/2026-12-12/gempa.csv (31 baris data)
+[2026-12-12 17:35:03] ===== transform selesai tanpa masalah =====

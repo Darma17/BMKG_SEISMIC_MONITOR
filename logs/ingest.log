@@ -330,3 +330,19 @@
 [2026-12-12 17:25:03] OK    gempadirasakan tersimpan di /home/darma/mini_project/data/raw/2026-12-12/gempadirasakan_172501.json
 [2026-12-12 17:25:03] OK    access log Apache disalin ke /home/darma/mini_project/data/raw/2026-12-12/access_172501.log
 [2026-12-12 17:25:03] ===== ingest selesai tanpa masalah =====
+[2026-12-12 17:30:01] ===== ingest mulai =====
+[2026-12-12 17:30:02] INFO  ping ke www.bmkg.go.id berhasil
+[2026-12-12 17:30:02] INFO  port 443 di www.bmkg.go.id terbuka
+[2026-12-12 17:30:03] OK    autogempa tersimpan di /home/darma/mini_project/data/raw/2026-12-12/autogempa_173001.json
+[2026-12-12 17:30:03] OK    gempaterkini tersimpan di /home/darma/mini_project/data/raw/2026-12-12/gempaterkini_173001.json
+[2026-12-12 17:30:03] OK    gempadirasakan tersimpan di /home/darma/mini_project/data/raw/2026-12-12/gempadirasakan_173001.json
+[2026-12-12 17:30:03] OK    access log Apache disalin ke /home/darma/mini_project/data/raw/2026-12-12/access_173001.log
+[2026-12-12 17:30:03] ===== ingest selesai tanpa masalah =====
+[2026-12-12 17:35:01] ===== ingest mulai =====
+[2026-12-12 17:35:02] INFO  ping ke www.bmkg.go.id berhasil
+[2026-12-12 17:35:02] INFO  port 443 di www.bmkg.go.id terbuka
+[2026-12-12 17:35:02] OK    autogempa tersimpan di /home/darma/mini_project/data/raw/2026-12-12/autogempa_173501.json
+[2026-12-12 17:35:02] OK    gempaterkini tersimpan di /home/darma/mini_project/data/raw/2026-12-12/gempaterkini_173501.json
+[2026-12-12 17:35:03] OK    gempadirasakan tersimpan di /home/darma/mini_project/data/raw/2026-12-12/gempadirasakan_173501.json
+[2026-12-12 17:35:03] OK    access log Apache disalin ke /home/darma/mini_project/data/raw/2026-12-12/access_173501.log
+[2026-12-12 17:35:03] ===== ingest selesai tanpa masalah =====

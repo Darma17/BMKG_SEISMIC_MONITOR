@@ -38,3 +38,19 @@ backupuser@localhost: Permission denied (publickey,password,keyboard-interactive
 [2026-12-12 17:25:04] OK    verifikasi archive: isi sumber dan tujuan sama
 [2026-12-12 17:25:04] INFO  total file di tujuan backup: 5
 [2026-12-12 17:25:04] ===== backup selesai tanpa masalah =====
+[2026-12-12 17:30:03] ===== backup mulai (tujuan: backupuser@localhost:/home/backupuser/backup_gempa) =====
+[2026-12-12 17:30:03] OK    login SSH tanpa password berhasil
+[2026-12-12 17:30:04] OK    clean disinkronkan (2 file baru atau berubah)
+[2026-12-12 17:30:04] OK    verifikasi clean: isi sumber dan tujuan sama
+[2026-12-12 17:30:04] OK    archive disinkronkan (0 file baru atau berubah)
+[2026-12-12 17:30:04] OK    verifikasi archive: isi sumber dan tujuan sama
+[2026-12-12 17:30:04] INFO  total file di tujuan backup: 5
+[2026-12-12 17:30:04] ===== backup selesai tanpa masalah =====
+[2026-12-12 17:35:03] ===== backup mulai (tujuan: backupuser@localhost:/home/backupuser/backup_gempa) =====
+[2026-12-12 17:35:03] OK    login SSH tanpa password berhasil
+[2026-12-12 17:35:03] OK    clean disinkronkan (2 file baru atau berubah)
+[2026-12-12 17:35:03] OK    verifikasi clean: isi sumber dan tujuan sama
+[2026-12-12 17:35:04] OK    archive disinkronkan (0 file baru atau berubah)
+[2026-12-12 17:35:04] OK    verifikasi archive: isi sumber dan tujuan sama
+[2026-12-12 17:35:04] INFO  total file di tujuan backup: 5
+[2026-12-12 17:35:04] ===== backup selesai tanpa masalah =====

@@ -1,0 +1,16 @@
+RINGKASAN DATA GEMPA - 2026-12-11
+Dibuat pada            : 2026-12-11 20:20:03
+------------------------------------------
+Jumlah baris di CSV    : 33
+Jumlah gempa unik      : 28
+Magnitudo rata-rata    : 4.62
+Magnitudo terbesar     : 5.6
+  lokasi               : 230 km Tenggara SUMBAWABARAT-NTB
+  waktu                : 26 Nov 2026 16:08:39 WIB
+Magnitudo terkecil     : 2.6
+Gempa M 5.0 ke atas    : 15
+Kedalaman rata-rata    : 66.5 km
+Baris per kategori     :
+  - terbaru   : 2
+  - m5plus    : 15
+  - dirasakan : 16
