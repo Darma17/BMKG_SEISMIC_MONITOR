@@ -2,6 +2,10 @@
 
 ROOT="$(git rev-parse --show-toplevel)"
 CABANG="$(git rev-parse --abbrev-ref HEAD)"
+LOG="$ROOT/logs/hook.log"
+
+mkdir -p "$ROOT/logs"
+echo "[$(date '+%F %T')] post-merge terpicu di branch $CABANG" >> "$LOG"
 
 if [ "$CABANG" = "main" ]; then
 	echo "[hook] merge ke main terdeteksi. menjalankan pipeline..."
