@@ -1,5 +1,5 @@
 RINGKASAN DATA GEMPA - 2026-12-12
-Dibuat pada            : 2026-12-12 17:35:03
+Dibuat pada            : 2026-12-12 17:40:04
 ------------------------------------------
 Jumlah baris di CSV    : 31
 Jumlah gempa unik      : 28

@@ -872,3 +872,26 @@ Mem:            3921        1361        1705          10        1092        2560
 -- ukuran folder data --
 1.8M	/home/darma/mini_project/data
 
+=== 2026-12-12 17:40:05 | exit=0 | durasi=4 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3960    3959 darma     0.2  0.0  3468       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1721 darma     5.0  7.6 gnome-shell
+   1819 darma     1.4  6.0 gnome-software
+   2578 darma     0.8  1.4 gnome-terminal-
+   3957 root      0.7  0.1 cron
+   1794 darma     0.5  0.2 ibus-daemon
+-- top: ringkasan sistem --
+top - 17:40:05 up 18 min,  1 user,  load average: 0.36, 0.24, 0.21
+Tasks: 198 total,   2 running, 196 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.8 us,  9.5 sy,  0.0 ni, 85.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,   1758.1 free,   1307.1 used,   1096.4 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2614.8 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1307        1757          11        1096        2614
+-- ukuran folder data --
+1.8M	/home/darma/mini_project/data
+
