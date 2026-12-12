@@ -463,7 +463,7 @@ cat > "$WEB_DIR/index.html.tmp" <<EOF
     </div>
   </header>
 
-  <!-- KPI Cards -->
+  <!--KPI Cards-->
   <div class="kpi-grid">
     <div class="kpi-card">
       <div class="kpi-label">Total Kejadian (Unik)</div>
