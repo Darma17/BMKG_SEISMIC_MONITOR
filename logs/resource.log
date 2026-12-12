@@ -1,0 +1,828 @@
+=== 2026-12-11 14:09:24 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3825    2503 darma     0.4  0.0  3488       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   3150 darma     6.3 12.3 firefox-esr
+   1675 darma     6.2  8.4 gnome-shell
+   3368 darma     4.7 15.3 Isolated Web Co
+   2466 darma     0.9  1.4 gnome-terminal-
+   1781 darma     0.5  5.0 gnome-software
+-- top: ringkasan sistem --
+top - 14:09:25 up 25 min,  1 user,  load average: 0.25, 0.38, 0.36
+Tasks: 208 total,   1 running, 207 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  4.5 sy,  0.0 ni, 95.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    152.1 free,   2257.3 used,   1788.3 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1664.6 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2257         152          35        1788        1664
+-- ukuran folder data --
+160K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:12:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   4085    4084 darma     0.0  0.0  3444       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     6.0  8.4 gnome-shell
+   3150 darma     5.3 12.4 firefox-esr
+   3368 darma     4.0 15.4 Isolated Web Co
+   2466 darma     0.9  1.4 gnome-terminal-
+   4082 root      0.8  0.1 cron
+-- top: ringkasan sistem --
+top - 14:12:04 up 28 min,  1 user,  load average: 0.91, 0.53, 0.41
+Tasks: 211 total,   1 running, 210 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us, 10.5 sy,  0.0 ni, 89.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    153.6 free,   2255.1 used,   1789.0 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1666.8 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2255         153          35        1788        1666
+-- ukuran folder data --
+184K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:13:03 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   4326    4325 darma     0.4  0.0  3384       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     6.1  8.4 gnome-shell
+   3150 darma     5.2 12.6 firefox-esr
+   3368 darma     3.9 15.5 Isolated Web Co
+   2466 darma     0.9  1.4 gnome-terminal-
+   1781 darma     0.4  5.0 gnome-software
+-- top: ringkasan sistem --
+top - 14:13:03 up 29 min,  1 user,  load average: 0.59, 0.53, 0.42
+Tasks: 211 total,   1 running, 210 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    142.0 free,   2265.8 used,   1790.0 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1656.1 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2265         141          35        1789        1656
+-- ukuran folder data --
+208K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:14:03 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   4563    4562 darma     0.0  0.0  3384       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     6.0  8.4 gnome-shell
+   3150 darma     5.0 12.7 firefox-esr
+   3368 darma     3.7 15.5 Isolated Web Co
+   2466 darma     0.9  1.4 gnome-terminal-
+   1781 darma     0.4  5.0 gnome-software
+-- top: ringkasan sistem --
+top - 14:14:03 up 30 min,  1 user,  load average: 0.43, 0.50, 0.41
+Tasks: 211 total,   1 running, 210 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.0 us,  5.0 sy,  0.0 ni, 90.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    133.2 free,   2274.2 used,   1790.3 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1647.7 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2274         132          35        1790        1647
+-- ukuran folder data --
+232K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:15:05 | exit=0 | durasi=4 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   4803    4802 darma     0.2  0.0  3384       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     5.9  8.4 gnome-shell
+   3150 darma     4.7 12.8 firefox-esr
+   3368 darma     3.6 15.5 Isolated Web Co
+   2466 darma     0.9  1.4 gnome-terminal-
+   1781 darma     0.4  5.0 gnome-software
+-- top: ringkasan sistem --
+top - 14:15:05 up 31 min,  1 user,  load average: 0.16, 0.40, 0.38
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.7 us,  4.3 sy,  0.0 ni, 87.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    124.4 free,   2282.7 used,   1790.6 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1639.1 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2283         123          35        1790        1638
+-- ukuran folder data --
+256K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:16:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5034    5033 darma     0.0  0.0  3428       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     5.7  8.4 gnome-shell
+   3150 darma     4.5 12.8 firefox-esr
+   3368 darma     3.4 15.5 Isolated Web Co
+   2466 darma     0.9  1.4 gnome-terminal-
+   1781 darma     0.4  5.0 gnome-software
+-- top: ringkasan sistem --
+top - 14:16:05 up 32 min,  1 user,  load average: 0.20, 0.36, 0.37
+Tasks: 215 total,   1 running, 214 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  4.8 sy,  0.0 ni, 95.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    124.8 free,   2282.2 used,   1790.7 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1639.6 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2282         124          35        1790        1639
+-- ukuran folder data --
+280K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:17:03 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5266    5265 darma     0.3  0.0  3384       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   5478 darma     200  0.1 ps
+   1675 darma     5.6  8.4 gnome-shell
+   3150 darma     4.3 12.8 firefox-esr
+   3368 darma     3.3 15.5 Isolated Web Co
+   2466 darma     0.9  1.4 gnome-terminal-
+-- top: ringkasan sistem --
+top - 14:17:04 up 33 min,  1 user,  load average: 0.23, 0.33, 0.35
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.5 us,  0.0 sy,  0.0 ni, 95.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    120.8 free,   2286.1 used,   1790.8 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1635.8 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2286         120          35        1790        1635
+-- ukuran folder data --
+304K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:18:03 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5497    5496 darma     0.0  0.0  3408       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     5.4  8.4 gnome-shell
+   3150 darma     4.2 13.5 firefox-esr
+   3368 darma     3.2 15.5 Isolated Web Co
+   2466 darma     0.8  1.4 gnome-terminal-
+   5494 root      0.8  0.1 cron
+-- top: ringkasan sistem --
+top - 14:18:03 up 34 min,  1 user,  load average: 0.40, 0.33, 0.35
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.0 us, 10.0 sy,  0.0 ni, 85.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    193.6 free,   2320.7 used,   1691.1 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1601.2 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2320         193          35        1691        1601
+-- ukuran folder data --
+328K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:19:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5733    5732 darma     0.3  0.0  3392       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     5.3  8.4 gnome-shell
+   3150 darma     4.1 13.6 firefox-esr
+   3368 darma     3.1 15.6 Isolated Web Co
+   5733 darma     1.0  0.0 pipeline.sh
+   2466 darma     0.8  1.4 gnome-terminal-
+-- top: ringkasan sistem --
+top - 14:19:04 up 35 min,  1 user,  load average: 0.27, 0.31, 0.35
+Tasks: 215 total,   1 running, 214 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.3 us,  4.3 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    186.4 free,   2327.5 used,   1691.7 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1594.4 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2327         186          35        1691        1594
+-- ukuran folder data --
+352K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:20:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5968    5967 darma     0.0  0.0  3384       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     5.3  8.4 gnome-shell
+   3150 darma     4.0 13.6 firefox-esr
+   3368 darma     3.1 16.1 Isolated Web Co
+   5992 darma     3.1  0.2 vi
+   2466 darma     0.8  1.4 gnome-terminal-
+-- top: ringkasan sistem --
+top - 14:20:04 up 36 min,  1 user,  load average: 0.44, 0.36, 0.36
+Tasks: 212 total,   2 running, 210 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  9.1 sy,  0.0 ni, 90.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    163.0 free,   2350.6 used,   1691.9 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1571.2 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2350         162          35        1691        1571
+-- ukuran folder data --
+376K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:23:02 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   6224    2503 darma     0.4  0.0  3456       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     5.5  8.7 gnome-shell
+   3150 darma     4.0 13.7 firefox-esr
+   3368 darma     3.1 16.4 Isolated Web Co
+   2466 darma     0.8  1.4 gnome-terminal-
+   6224 darma     0.4  0.0 pipeline.sh
+-- top: ringkasan sistem --
+top - 14:23:02 up 39 min,  1 user,  load average: 0.17, 0.27, 0.32
+Tasks: 209 total,   1 running, 208 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.8 us,  4.8 sy,  0.0 ni, 90.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    138.4 free,   2374.7 used,   1692.2 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1547.1 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2374         138          35        1692        1547
+-- ukuran folder data --
+404K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:25:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   6475    6474 darma     1.2  0.0  3392       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   6687 darma     100  0.1 ps
+   1675 darma     5.5  8.7 gnome-shell
+   3150 darma     4.2 13.9 firefox-esr
+   3368 darma     3.3 14.8 Isolated Web Co
+   6475 darma     1.2  0.0 pipeline.sh
+-- top: ringkasan sistem --
+top - 14:25:05 up 41 min,  1 user,  load average: 0.46, 0.42, 0.37
+Tasks: 209 total,   1 running, 208 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.8 us,  0.0 sy,  0.0 ni, 95.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    257.5 free,   2354.6 used,   1584.3 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1567.2 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2354         257          35        1584        1567
+-- ukuran folder data --
+432K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:30:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   6753    6752 darma     1.1  0.0  3444       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   6965 darma     300  0.1 ps
+   6966 darma     100  0.0 head
+   1675 darma     5.0  8.7 gnome-shell
+   3150 darma     4.4 16.4 firefox-esr
+   3368 darma     3.1 14.2 Isolated Web Co
+-- top: ringkasan sistem --
+top - 14:30:05 up 46 min,  1 user,  load average: 0.33, 0.28, 0.31
+Tasks: 213 total,   1 running, 212 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  4.8 sy,  0.0 ni, 95.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    178.7 free,   2422.4 used,   1595.4 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1499.5 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2422         178          35        1595        1499
+-- ukuran folder data --
+460K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:35:05 | exit=0 | durasi=4 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   7014    7012 darma     1.4  0.0  3388       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   7226 darma     200  0.1 ps
+   7227 darma     100  0.0 head
+   1675 darma     4.6  8.7 gnome-shell
+   3150 darma     4.0 16.5 firefox-esr
+   3368 darma     2.8 14.3 Isolated Web Co
+-- top: ringkasan sistem --
+top - 14:35:05 up 51 min,  1 user,  load average: 0.38, 0.21, 0.26
+Tasks: 213 total,   1 running, 212 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us, 16.7 sy,  0.0 ni, 79.2 id,  0.0 wa,  0.0 hi,  4.2 si,  0.0 st 
+MiB Mem :   3921.9 total,    168.0 free,   2432.5 used,   1595.9 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1489.4 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2432         168          35        1595        1489
+-- ukuran folder data --
+488K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:40:05 | exit=0 | durasi=4 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   7270    7269 darma     1.4  0.0  3352       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   7483 darma     100  0.1 ps
+   1675 darma     4.2  8.7 gnome-shell
+   3150 darma     3.7 16.5 firefox-esr
+   3368 darma     2.5 14.3 Isolated Web Co
+   7265 root      1.8  0.1 cron
+-- top: ringkasan sistem --
+top - 14:40:05 up 56 min,  1 user,  load average: 0.09, 0.11, 0.20
+Tasks: 211 total,   1 running, 210 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  5.0 sy,  0.0 ni, 95.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    181.8 free,   2418.6 used,   1596.1 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1503.3 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2418         181          35        1596        1503
+-- ukuran folder data --
+520K	/home/darma/mini_project/data
+
+=== 2026-12-11 14:45:05 | exit=0 | durasi=4 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   7562    7561 darma     0.8  0.0  3424       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh /home/darma/mini_project/logs/cron.log
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     3.9  8.7 gnome-shell
+   3150 darma     3.4 16.5 firefox-esr
+   3368 darma     2.2 14.4 Isolated Web Co
+   7554 root      1.3  0.1 cron
+   7562 darma     0.8  0.0 pipeline.sh
+-- top: ringkasan sistem --
+top - 14:45:05 up  1:01,  1 user,  load average: 0.14, 0.09, 0.16
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  4.5 sy,  0.0 ni, 95.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    185.6 free,   2414.3 used,   1596.5 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1507.6 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2414         185          35        1596        1507
+-- ukuran folder data --
+552K	/home/darma/mini_project/data
+
+=== 2026-12-11 15:13:24 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   8803    2503 darma     0.7  0.0  3504       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   8005 darma     5.9 10.1 Isolated Web Co
+   1675 darma     5.3  6.0 gnome-shell
+   3150 darma     4.8 16.6 firefox-esr
+   3368 darma     1.7 10.8 Isolated Web Co
+   8779 root      1.2  1.1 fwupd
+-- top: ringkasan sistem --
+top - 15:13:25 up  1:29,  1 user,  load average: 0.40, 0.78, 0.80
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  4.5 sy,  0.0 ni, 95.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    659.6 free,   2378.2 used,   1149.1 buff/cache     
+MiB Swap:   1618.0 total,   1090.7 free,    527.3 used.   1543.7 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2378         659          25        1149        1543
+-- ukuran folder data --
+584K	/home/darma/mini_project/data
+
+=== 2026-12-11 15:17:17 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   9122    2503 darma     0.3  0.0  3392       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1675 darma     6.3  6.0 gnome-shell
+   8005 darma     5.9 11.2 Isolated Web Co
+   3150 darma     5.6 18.0 firefox-esr
+   3368 darma     1.6 10.8 Isolated Web Co
+   8028 darma     1.0  3.4 Isolated Web Co
+-- top: ringkasan sistem --
+top - 15:17:18 up  1:33,  1 user,  load average: 1.02, 1.23, 1.00
+Tasks: 216 total,   1 running, 215 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    483.1 free,   2545.1 used,   1191.1 buff/cache     
+MiB Swap:   1618.0 total,   1096.2 free,    521.8 used.   1376.7 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2545         483          57        1191        1376
+-- ukuran folder data --
+620K	/home/darma/mini_project/data
+
+=== 2026-12-11 18:50:26 | exit=1 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3022    2489 darma     0.4  0.0  3380       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   2615 darma    34.2 10.9 firefox-esr
+   2843 darma    31.0  8.8 Isolated Web Co
+   1680 darma    18.7  8.1 gnome-shell
+   1115 root      8.1  1.0 packagekitd
+   1781 darma     6.3  2.8 gnome-software
+-- top: ringkasan sistem --
+top - 18:50:26 up 2 min,  1 user,  load average: 2.11, 1.07, 0.41
+Tasks: 217 total,   1 running, 216 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    705.1 free,   1838.0 used,   1680.6 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2083.9 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1837         705          66        1680        2083
+-- ukuran folder data --
+652K	/home/darma/mini_project/data
+
+=== 2026-12-11 18:51:54 | exit=1 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3115    2489 darma     0.4  0.0  3424       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   3183 darma     100  0.1 ps
+   2615 darma    16.5 10.6 firefox-esr
+   2843 darma    13.8  8.8 Isolated Web Co
+   1680 darma    13.3  8.0 gnome-shell
+   1115 root      4.9  1.0 packagekitd
+-- top: ringkasan sistem --
+top - 18:51:54 up 4 min,  1 user,  load average: 0.47, 0.79, 0.37
+Tasks: 217 total,   1 running, 216 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  5.0 sy,  0.0 ni, 95.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    729.9 free,   1812.5 used,   1681.2 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2109.4 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1812         729          66        1681        2109
+-- ukuran folder data --
+684K	/home/darma/mini_project/data
+
+=== 2026-12-11 18:58:25 | exit=1 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3508    2489 darma     0.0  0.0  3420       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1680 darma    21.0  8.0 gnome-shell
+   2615 darma    21.0 14.9 firefox-esr
+   2899 darma     9.7 14.7 Isolated Web Co
+   2843 darma     4.4  8.6 Isolated Web Co
+   2913 darma     1.9  4.3 Isolated Web Co
+-- top: ringkasan sistem --
+top - 18:58:25 up 10 min,  1 user,  load average: 0.94, 1.25, 0.80
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.8 us,  0.0 sy,  0.0 ni, 95.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    164.8 free,   2490.5 used,   1557.0 buff/cache     
+MiB Swap:   1618.0 total,   1617.7 free,      0.3 used.   1431.3 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2490         164          53        1557        1431
+-- ukuran folder data --
+716K	/home/darma/mini_project/data
+
+=== 2026-12-11 19:04:34 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3745    2489 darma     0.0  0.0  3456       00:02 /bin/bash ./pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1680 darma    23.0  8.0 gnome-shell
+   2615 darma    20.9 14.0 firefox-esr
+   2899 darma     6.8 14.2 Isolated Web Co
+   2843 darma     2.8  8.6 Isolated Web Co
+   2913 darma     2.3  4.5 Isolated Web Co
+-- top: ringkasan sistem --
+top - 19:04:34 up 16 min,  1 user,  load average: 1.00, 1.47, 1.07
+Tasks: 217 total,   1 running, 216 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  5.0 sy,  0.0 ni, 95.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    276.2 free,   2588.7 used,   1349.0 buff/cache     
+MiB Swap:   1618.0 total,   1617.7 free,      0.3 used.   1333.2 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2588         276          54        1348        1333
+-- ukuran folder data --
+768K	/home/darma/mini_project/data
+
+=== 2026-12-11 19:30:06 | exit=0 | durasi=5 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   4469    4468 darma     1.7  0.0  3388       00:05 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   4683 darma     200  0.1 ps
+   1680 darma    25.7  8.2 gnome-shell
+   2615 darma    21.2 14.8 firefox-esr
+   3287 darma     6.1  3.6 Isolated Web Co
+   2899 darma     3.1 14.3 Isolated Web Co
+-- top: ringkasan sistem --
+top - 19:30:07 up 42 min,  1 user,  load average: 0.50, 0.71, 1.43
+Tasks: 218 total,   1 running, 217 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.3 us, 16.7 sy,  0.0 ni, 80.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    354.9 free,   2473.0 used,   1388.3 buff/cache     
+MiB Swap:   1618.0 total,   1617.7 free,      0.3 used.   1448.9 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2473         354          57        1388        1448
+-- ukuran folder data --
+828K	/home/darma/mini_project/data
+
+=== 2026-12-11 19:35:06 | exit=0 | durasi=5 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   4736    4735 darma     1.6  0.0  3420       00:05 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   4950 darma     200  0.1 ps
+   4951 darma    50.0  0.0 head
+   1680 darma    23.1  8.2 gnome-shell
+   2615 darma    19.1 14.8 firefox-esr
+   3287 darma     5.5  3.6 Isolated Web Co
+-- top: ringkasan sistem --
+top - 19:35:07 up 47 min,  1 user,  load average: 0.62, 0.42, 1.08
+Tasks: 220 total,   1 running, 219 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.7 us, 11.1 sy,  0.0 ni, 85.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    350.7 free,   2477.0 used,   1389.2 buff/cache     
+MiB Swap:   1618.0 total,   1617.7 free,      0.3 used.   1444.9 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2477         350          57        1389        1444
+-- ukuran folder data --
+888K	/home/darma/mini_project/data
+
+=== 2026-12-11 19:40:06 | exit=0 | durasi=5 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5000    4999 darma     1.9  0.0  3400       00:05 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   5215 darma     100  0.1 ps
+   5216 darma    22.2  0.0 head
+   1680 darma    20.9  8.2 gnome-shell
+   2615 darma    17.6 14.9 firefox-esr
+   5202 root      8.6  0.0 kworker/u9:3-ext4-rsv-conversion
+-- top: ringkasan sistem --
+top - 19:40:07 up 52 min,  1 user,  load average: 0.41, 0.34, 0.86
+Tasks: 219 total,   1 running, 218 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.7 us,  7.7 sy,  0.0 ni, 84.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    337.7 free,   2489.7 used,   1389.6 buff/cache     
+MiB Swap:   1618.0 total,   1617.7 free,      0.3 used.   1432.2 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2489         337          57        1389        1432
+-- ukuran folder data --
+948K	/home/darma/mini_project/data
+
+=== 2026-12-11 19:45:24 | exit=1 | durasi=23 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   2605    2603 darma     0.0  0.0  3384       00:23 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1107 root     10.5  1.0 packagekitd
+   1664 darma     9.1  7.6 gnome-shell
+   1778 darma     8.7  2.6 gnome-software
+   1911 darma     3.4  0.7 ibus-extension-
+   2452 darma     1.4  1.3 gnome-terminal-
+-- top: ringkasan sistem --
+top - 19:45:24 up 1 min,  1 user,  load average: 2.74, 1.35, 0.51
+Tasks: 210 total,   1 running, 209 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,   2064.1 free,   1122.9 used,    968.5 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2799.0 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1122        2064          11         968        2799
+-- ukuran folder data --
+948K	/home/darma/mini_project/data
+
+=== 2026-12-11 19:49:40 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3033    2492 darma     0.4  0.0  3504       00:02 /bin/bash ./mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   3245 darma     100  0.1 ps
+   1664 darma     7.0  7.6 gnome-shell
+   1107 root      2.9  1.0 packagekitd
+   1778 darma     2.2  2.6 gnome-software
+   2452 darma     1.1  1.3 gnome-terminal-
+-- top: ringkasan sistem --
+top - 19:49:40 up 6 min,  1 user,  load average: 0.31, 0.70, 0.44
+Tasks: 199 total,   1 running, 198 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,   2046.9 free,   1133.2 used,    975.6 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2788.7 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1132        2047          11         975        2788
+-- ukuran folder data --
+1012K	/home/darma/mini_project/data
+
+=== 2026-12-11 19:50:04 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3255    3254 darma     0.4  0.0  3428       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1664 darma     6.6  7.6 gnome-shell
+   1107 root      2.7  1.0 packagekitd
+   1778 darma     2.1  2.6 gnome-software
+   2452 darma     1.0  1.3 gnome-terminal-
+   1911 darma     0.7  0.7 ibus-extension-
+-- top: ringkasan sistem --
+top - 19:50:04 up 6 min,  1 user,  load average: 0.44, 0.69, 0.44
+Tasks: 201 total,   1 running, 200 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,   2020.0 free,   1159.9 used,    975.9 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2762.0 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1159        2019          11         975        2761
+-- ukuran folder data --
+1.1M	/home/darma/mini_project/data
+
+=== 2026-12-11 19:55:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   3869    3868 darma     0.3  0.0  3472       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   3713 darma    46.9 13.4 Isolated Web Co
+   3492 darma    46.6 11.1 firefox-esr
+   1664 darma     6.3  8.2 gnome-shell
+   3586 darma     3.3  4.3 Privileged Cont
+   3644 darma     2.0  2.8 WebExtensions
+-- top: ringkasan sistem --
+top - 19:55:04 up 11 min,  1 user,  load average: 2.83, 1.19, 0.64
+Tasks: 211 total,   2 running, 209 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.8 us, 21.1 sy,  0.0 ni, 63.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    346.2 free,   2144.3 used,   1732.8 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1777.6 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2142         348          65        1732        1779
+-- ukuran folder data --
+1.2M	/home/darma/mini_project/data
+
+=== 2026-12-11 20:00:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   4483    4482 darma     0.3  0.0  3524       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   3492 darma    12.5 11.0 firefox-esr
+   3713 darma    10.4 13.7 Isolated Web Co
+   1664 darma     7.7  8.1 gnome-shell
+   2452 darma     1.1  1.4 gnome-terminal-
+   1778 darma     0.7  3.8 gnome-software
+-- top: ringkasan sistem --
+top - 20:00:04 up 16 min,  1 user,  load average: 0.54, 0.88, 0.68
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.3 us,  4.3 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    346.6 free,   2089.2 used,   1761.2 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1832.7 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2089         346          34        1761        1832
+-- ukuran folder data --
+1.2M	/home/darma/mini_project/data
+
+=== 2026-12-11 20:05:05 | exit=0 | durasi=4 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5273    5272 darma     2.0  0.0  3368       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   5499 darma     100  0.1 ps
+   3492 darma    12.1 11.4 firefox-esr
+   3713 darma    10.7 15.5 Isolated Web Co
+   1664 darma     9.5  8.1 gnome-shell
+   4460 root      1.7  1.0 packagekitd
+-- top: ringkasan sistem --
+top - 20:05:06 up 21 min,  1 user,  load average: 1.76, 1.02, 0.78
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 28.6 us, 42.9 sy,  0.0 ni, 23.8 id,  0.0 wa,  0.0 hi,  4.8 si,  0.0 st 
+MiB Mem :   3921.9 total,    132.9 free,   2217.8 used,   1847.9 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1704.1 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2213         137          34        1847        1708
+-- ukuran folder data --
+1.3M	/home/darma/mini_project/data
+
+=== 2026-12-11 20:10:03 | exit=0 | durasi=2 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5569    5568 darma     1.1  0.0  3476       00:02 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   5802 darma     100  0.1 ps
+   3492 darma     8.8 11.3 firefox-esr
+   1664 darma     8.6  8.2 gnome-shell
+   3713 darma     7.9 16.1 Isolated Web Co
+   2452 darma     1.1  1.4 gnome-terminal-
+-- top: ringkasan sistem --
+top - 20:10:04 up 26 min,  1 user,  load average: 0.37, 0.48, 0.60
+Tasks: 212 total,   1 running, 211 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.3 us,  8.7 sy,  0.0 ni, 87.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    221.0 free,   2223.9 used,   1752.8 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1697.9 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2223         221          33        1752        1697
+-- ukuran folder data --
+1.4M	/home/darma/mini_project/data
+
+=== 2026-12-11 20:14:28 | exit=0 | durasi=4 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   5942    2492 darma     0.2  0.0  3392       00:03 /bin/bash ./mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1664 darma     8.3  8.2 gnome-shell
+   3492 darma     7.4 10.8 firefox-esr
+   5857 root      7.4  1.0 packagekitd
+   3713 darma     6.9 13.4 Isolated Web Co
+   1778 darma     1.1  3.6 gnome-software
+-- top: ringkasan sistem --
+top - 20:14:28 up 30 min,  1 user,  load average: 0.54, 0.47, 0.55
+Tasks: 213 total,   1 running, 212 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.3 us,  8.7 sy,  0.0 ni, 87.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    297.1 free,   2133.4 used,   1768.9 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1788.5 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2133         297          35        1768        1788
+-- ukuran folder data --
+1.4M	/home/darma/mini_project/data
+
+=== 2026-12-11 20:15:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   6267    6265 darma     0.0  0.0  3440       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1664 darma     8.2  8.2 gnome-shell
+   3492 darma     7.2 11.0 firefox-esr
+   3713 darma     6.7 13.3 Isolated Web Co
+   5857 root      5.0  1.0 packagekitd
+   2452 darma     1.1  1.4 gnome-terminal-
+-- top: ringkasan sistem --
+top - 20:15:04 up 31 min,  1 user,  load average: 0.30, 0.42, 0.53
+Tasks: 213 total,   1 running, 212 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    292.1 free,   2138.2 used,   1769.1 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   1783.7 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2138         292          35        1769        1783
+-- ukuran folder data --
+1.5M	/home/darma/mini_project/data
+
+=== 2026-12-11 20:20:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   6728    6727 darma     0.2  0.0  3508       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1664 darma     7.7  8.2 gnome-shell
+   3492 darma     6.9 13.5 firefox-esr
+   3713 darma     5.5 13.5 Isolated Web Co
+   2452 darma     1.0  1.4 gnome-terminal-
+   1778 darma     0.9  4.1 gnome-software
+-- top: ringkasan sistem --
+top - 20:20:05 up 36 min,  1 user,  load average: 0.20, 0.38, 0.50
+Tasks: 215 total,   1 running, 214 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  9.5 sy,  0.0 ni, 90.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,    303.0 free,   2335.2 used,   1561.8 buff/cache     
+MiB Swap:   1618.0 total,   1617.7 free,      0.3 used.   1586.7 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        2337         301          36        1561        1584
+-- ukuran folder data --
+1.5M	/home/darma/mini_project/data
+
+=== 2026-12-12 17:25:04 | exit=0 | durasi=3 detik | user=darma ===
+-- ps: proses pipeline ini --
+    PID    PPID USER     %CPU %MEM   RSS     ELAPSED CMD
+   2815    2814 darma     0.3  0.0  3416       00:03 /bin/bash /home/darma/mini_project/scripts/pipeline.sh
+-- ps: 5 proses terberat saat ini (CPU) --
+    PID USER     %CPU %MEM COMMAND
+   1819 darma     7.4  3.7 gnome-software
+   1721 darma     6.4  7.6 gnome-shell
+   1165 root      5.7  2.6 packagekitd
+   1958 darma     1.1  0.7 ibus-extension-
+   2578 darma     0.9  1.3 gnome-terminal-
+-- top: ringkasan sistem --
+top - 17:25:05 up 3 min,  1 user,  load average: 0.51, 0.66, 0.31
+Tasks: 214 total,   1 running, 213 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  9.5 us,  9.5 sy,  0.0 ni, 81.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3921.9 total,   1916.0 free,   1163.1 used,   1082.2 buff/cache     
+MiB Swap:   1618.0 total,   1618.0 free,      0.0 used.   2758.8 avail Mem 
+-- memori (MB) --
+               total        used        free      shared  buff/cache   available
+Mem:            3921        1163        1916          11        1082        2758
+-- ukuran folder data --
+1.6M	/home/darma/mini_project/data
+

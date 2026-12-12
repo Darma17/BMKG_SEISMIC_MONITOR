@@ -1,0 +1,240 @@
+[2026-12-11 14:09:22] ===== pipeline mulai =====
+[2026-12-11 14:09:24] OK    ambil selesai (2 detik)
+[2026-12-11 14:09:24] OK    transform selesai (0 detik)
+[2026-12-11 14:09:24] OK    summary selesai (0 detik)
+[2026-12-11 14:09:24] OK    dashboard selesai (0 detik)
+[2026-12-11 14:09:24] OK    archive selesai (0 detik)
+[2026-12-11 14:09:24] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 14:12:01] ===== pipeline mulai =====
+[2026-12-11 14:12:03] OK    ambil selesai (2 detik)
+[2026-12-11 14:12:03] OK    transform selesai (0 detik)
+[2026-12-11 14:12:03] OK    summary selesai (0 detik)
+[2026-12-11 14:12:03] OK    dashboard selesai (0 detik)
+[2026-12-11 14:12:04] OK    archive selesai (1 detik)
+[2026-12-11 14:12:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 14:13:01] ===== pipeline mulai =====
+[2026-12-11 14:13:03] OK    ambil selesai (2 detik)
+[2026-12-11 14:13:03] OK    transform selesai (0 detik)
+[2026-12-11 14:13:03] OK    summary selesai (0 detik)
+[2026-12-11 14:13:03] OK    dashboard selesai (0 detik)
+[2026-12-11 14:13:03] OK    archive selesai (0 detik)
+[2026-12-11 14:13:03] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 14:14:01] ===== pipeline mulai =====
+[2026-12-11 14:14:03] OK    ambil selesai (2 detik)
+[2026-12-11 14:14:03] OK    transform selesai (0 detik)
+[2026-12-11 14:14:03] OK    summary selesai (0 detik)
+[2026-12-11 14:14:03] OK    dashboard selesai (0 detik)
+[2026-12-11 14:14:03] OK    archive selesai (0 detik)
+[2026-12-11 14:14:03] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 14:15:01] ===== pipeline mulai =====
+[2026-12-11 14:15:04] OK    ambil selesai (3 detik)
+[2026-12-11 14:15:05] OK    transform selesai (1 detik)
+[2026-12-11 14:15:05] OK    summary selesai (0 detik)
+[2026-12-11 14:15:05] OK    dashboard selesai (0 detik)
+[2026-12-11 14:15:05] OK    archive selesai (0 detik)
+[2026-12-11 14:15:05] ===== pipeline selesai dalam 4 detik (0 peringatan) =====
+[2026-12-11 14:16:01] ===== pipeline mulai =====
+[2026-12-11 14:16:04] OK    ambil selesai (3 detik)
+[2026-12-11 14:16:04] OK    transform selesai (0 detik)
+[2026-12-11 14:16:04] OK    summary selesai (0 detik)
+[2026-12-11 14:16:04] OK    dashboard selesai (0 detik)
+[2026-12-11 14:16:04] OK    archive selesai (0 detik)
+[2026-12-11 14:16:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 14:17:01] ===== pipeline mulai =====
+[2026-12-11 14:17:03] OK    ambil selesai (2 detik)
+[2026-12-11 14:17:03] OK    transform selesai (0 detik)
+[2026-12-11 14:17:03] OK    summary selesai (0 detik)
+[2026-12-11 14:17:03] OK    dashboard selesai (0 detik)
+[2026-12-11 14:17:03] OK    archive selesai (0 detik)
+[2026-12-11 14:17:03] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 14:18:01] ===== pipeline mulai =====
+[2026-12-11 14:18:03] OK    ambil selesai (2 detik)
+[2026-12-11 14:18:03] OK    transform selesai (0 detik)
+[2026-12-11 14:18:03] OK    summary selesai (0 detik)
+[2026-12-11 14:18:03] OK    dashboard selesai (0 detik)
+[2026-12-11 14:18:03] OK    archive selesai (0 detik)
+[2026-12-11 14:18:03] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 14:19:01] ===== pipeline mulai =====
+[2026-12-11 14:19:04] OK    ambil selesai (3 detik)
+[2026-12-11 14:19:04] OK    transform selesai (0 detik)
+[2026-12-11 14:19:04] OK    summary selesai (0 detik)
+[2026-12-11 14:19:04] OK    dashboard selesai (0 detik)
+[2026-12-11 14:19:04] OK    archive selesai (0 detik)
+[2026-12-11 14:19:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 14:20:01] ===== pipeline mulai =====
+[2026-12-11 14:20:03] OK    ambil selesai (2 detik)
+[2026-12-11 14:20:04] OK    transform selesai (1 detik)
+[2026-12-11 14:20:04] OK    summary selesai (0 detik)
+[2026-12-11 14:20:04] OK    dashboard selesai (0 detik)
+[2026-12-11 14:20:04] OK    archive selesai (0 detik)
+[2026-12-11 14:20:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 14:22:59] ===== pipeline mulai =====
+[2026-12-11 14:23:01] OK    ambil selesai (2 detik)
+[2026-12-11 14:23:01] OK    transform selesai (0 detik)
+[2026-12-11 14:23:01] OK    summary selesai (0 detik)
+[2026-12-11 14:23:02] OK    dashboard selesai (1 detik)
+[2026-12-11 14:23:02] OK    archive selesai (0 detik)
+[2026-12-11 14:23:02] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 14:25:01] ===== pipeline mulai =====
+[2026-12-11 14:25:03] OK    ambil selesai (2 detik)
+[2026-12-11 14:25:04] OK    transform selesai (1 detik)
+[2026-12-11 14:25:04] OK    summary selesai (0 detik)
+[2026-12-11 14:25:04] OK    dashboard selesai (0 detik)
+[2026-12-11 14:25:04] OK    archive selesai (0 detik)
+[2026-12-11 14:25:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 14:30:01] ===== pipeline mulai =====
+[2026-12-11 14:30:04] OK    ambil selesai (3 detik)
+[2026-12-11 14:30:04] OK    transform selesai (0 detik)
+[2026-12-11 14:30:04] OK    summary selesai (0 detik)
+[2026-12-11 14:30:04] OK    dashboard selesai (0 detik)
+[2026-12-11 14:30:04] OK    archive selesai (0 detik)
+[2026-12-11 14:30:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 14:35:01] ===== pipeline mulai =====
+[2026-12-11 14:35:04] OK    ambil selesai (3 detik)
+[2026-12-11 14:35:04] OK    transform selesai (0 detik)
+[2026-12-11 14:35:04] OK    summary selesai (0 detik)
+[2026-12-11 14:35:04] OK    dashboard selesai (0 detik)
+[2026-12-11 14:35:05] OK    archive selesai (1 detik)
+[2026-12-11 14:35:05] ===== pipeline selesai dalam 4 detik (0 peringatan) =====
+[2026-12-11 14:40:01] ===== pipeline mulai =====
+[2026-12-11 14:40:04] OK    ambil selesai (3 detik)
+[2026-12-11 14:40:04] OK    transform selesai (0 detik)
+[2026-12-11 14:40:04] OK    summary selesai (0 detik)
+[2026-12-11 14:40:05] OK    dashboard selesai (1 detik)
+[2026-12-11 14:40:05] OK    archive selesai (0 detik)
+[2026-12-11 14:40:05] ===== pipeline selesai dalam 4 detik (0 peringatan) =====
+[2026-12-11 14:45:02] ===== pipeline mulai =====
+[2026-12-11 14:45:04] OK    ambil selesai (2 detik)
+[2026-12-11 14:45:04] OK    transform selesai (0 detik)
+[2026-12-11 14:45:05] OK    summary selesai (1 detik)
+[2026-12-11 14:45:05] OK    dashboard selesai (0 detik)
+[2026-12-11 14:45:05] OK    archive selesai (0 detik)
+[2026-12-11 14:45:05] ===== pipeline selesai dalam 4 detik (0 peringatan) =====
+[2026-12-11 15:13:22] ===== pipeline mulai =====
+[2026-12-11 15:13:24] OK    ambil selesai (2 detik)
+[2026-12-11 15:13:24] OK    transform selesai (0 detik)
+[2026-12-11 15:13:24] OK    summary selesai (0 detik)
+[2026-12-11 15:13:24] OK    dashboard selesai (0 detik)
+[2026-12-11 15:13:24] OK    archive selesai (0 detik)
+[2026-12-11 15:13:24] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 15:17:15] ===== pipeline mulai =====
+[2026-12-11 15:17:17] OK    ambil selesai (2 detik)
+[2026-12-11 15:17:17] OK    transform selesai (0 detik)
+[2026-12-11 15:17:17] OK    summary selesai (0 detik)
+[2026-12-11 15:17:17] OK    dashboard selesai (0 detik)
+[2026-12-11 15:17:17] OK    archive selesai (0 detik)
+[2026-12-11 15:17:17] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 18:50:24] ===== pipeline mulai =====
+[2026-12-11 18:50:26] ERROR ambil gagal (exit 1), pipeline dihentikan, rincian ada di folder logs/
+[2026-12-11 18:51:51] ===== pipeline mulai =====
+[2026-12-11 18:51:54] ERROR ambil gagal (exit 1), pipeline dihentikan, rincian ada di folder logs/
+[2026-12-11 18:58:23] ===== pipeline mulai =====
+[2026-12-11 18:58:25] ERROR ambil gagal (exit 1), pipeline dihentikan, rincian ada di folder logs/
+[2026-12-11 19:04:31] ===== pipeline mulai =====
+[2026-12-11 19:04:33] OK    ambil selesai (2 detik)
+[2026-12-11 19:04:34] OK    transform selesai (1 detik)
+[2026-12-11 19:04:34] OK    summary selesai (0 detik)
+[2026-12-11 19:04:34] OK    dashboard selesai (0 detik)
+[2026-12-11 19:04:34] OK    archive selesai (0 detik)
+[2026-12-11 19:04:34] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 19:30:01] ===== pipeline mulai =====
+[2026-12-11 19:30:04] OK    ambil selesai (3 detik)
+[2026-12-11 19:30:05] OK    transform selesai (1 detik)
+[2026-12-11 19:30:05] OK    summary selesai (0 detik)
+[2026-12-11 19:30:06] OK    dashboard selesai (1 detik)
+[2026-12-11 19:30:06] OK    archive selesai (0 detik)
+[2026-12-11 19:30:06] ===== pipeline selesai dalam 5 detik (0 peringatan) =====
+[2026-12-11 19:35:01] ===== pipeline mulai =====
+[2026-12-11 19:35:05] OK    ambil selesai (4 detik)
+[2026-12-11 19:35:05] OK    transform selesai (0 detik)
+[2026-12-11 19:35:05] OK    summary selesai (0 detik)
+[2026-12-11 19:35:06] OK    dashboard selesai (1 detik)
+[2026-12-11 19:35:06] OK    archive selesai (0 detik)
+[2026-12-11 19:35:06] ===== pipeline selesai dalam 5 detik (0 peringatan) =====
+[2026-12-11 19:40:02] ===== pipeline mulai =====
+[2026-12-11 19:40:05] OK    ambil selesai (3 detik)
+[2026-12-11 19:40:05] OK    transform selesai (0 detik)
+[2026-12-11 19:40:06] OK    summary selesai (1 detik)
+[2026-12-11 19:40:06] OK    dashboard selesai (0 detik)
+[2026-12-11 19:40:06] OK    archive selesai (0 detik)
+[2026-12-11 19:40:06] ===== pipeline selesai dalam 5 detik (0 peringatan) =====
+[2026-12-11 19:45:01] ===== pipeline mulai =====
+www.bmkg.go.id: forward host lookup failed: Host name lookup failure : Resource temporarily unavailable
+[2026-12-11 19:45:24] ERROR ambil gagal (exit 1), pipeline dihentikan, rincian ada di folder logs/
+[2026-12-11 19:49:38] ===== pipeline mulai =====
+[2026-12-11 19:49:40] OK    ambil selesai (2 detik)
+[2026-12-11 19:49:40] OK    transform selesai (0 detik)
+[2026-12-11 19:49:40] OK    summary selesai (0 detik)
+[2026-12-11 19:49:40] OK    dashboard selesai (0 detik)
+[2026-12-11 19:49:40] OK    archive selesai (0 detik)
+[2026-12-11 19:49:40] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 19:50:02] ===== pipeline mulai =====
+[2026-12-11 19:50:04] OK    ambil selesai (2 detik)
+[2026-12-11 19:50:04] OK    transform selesai (0 detik)
+[2026-12-11 19:50:04] OK    summary selesai (0 detik)
+[2026-12-11 19:50:04] OK    dashboard selesai (0 detik)
+[2026-12-11 19:50:04] OK    archive selesai (0 detik)
+[2026-12-11 19:50:04] ===== pipeline selesai dalam 2 detik (0 peringatan) =====
+[2026-12-11 19:55:01] ===== pipeline mulai =====
+[2026-12-11 19:55:03] OK    ambil selesai (2 detik)
+[2026-12-11 19:55:03] OK    transform selesai (0 detik)
+[2026-12-11 19:55:03] OK    summary selesai (0 detik)
+[2026-12-11 19:55:04] OK    dashboard selesai (1 detik)
+[2026-12-11 19:55:04] OK    archive selesai (0 detik)
+[2026-12-11 19:55:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 20:00:01] ===== pipeline mulai =====
+[2026-12-11 20:00:03] OK    ambil selesai (2 detik)
+[2026-12-11 20:00:03] OK    transform selesai (0 detik)
+[2026-12-11 20:00:03] OK    summary selesai (0 detik)
+[2026-12-11 20:00:04] OK    dashboard selesai (1 detik)
+[2026-12-11 20:00:04] OK    archive selesai (0 detik)
+[2026-12-11 20:00:04] WARN  backup gagal (exit 1), tidak fatal, pipeline lanjut
+[2026-12-11 20:00:04] ===== pipeline selesai dalam 3 detik (1 peringatan) =====
+[2026-12-11 20:05:01] ===== pipeline mulai =====
+[2026-12-11 20:05:04] OK    ambil selesai (3 detik)
+[2026-12-11 20:05:04] OK    transform selesai (0 detik)
+[2026-12-11 20:05:04] OK    summary selesai (0 detik)
+[2026-12-11 20:05:04] OK    dashboard selesai (0 detik)
+[2026-12-11 20:05:05] OK    archive selesai (1 detik)
+[2026-12-11 20:05:05] WARN  backup gagal (exit 1), tidak fatal, pipeline lanjut
+[2026-12-11 20:05:05] ===== pipeline selesai dalam 4 detik (1 peringatan) =====
+[2026-12-11 20:10:01] ===== pipeline mulai =====
+[2026-12-11 20:10:03] OK    ambil selesai (2 detik)
+[2026-12-11 20:10:03] OK    transform selesai (0 detik)
+[2026-12-11 20:10:03] OK    summary selesai (0 detik)
+[2026-12-11 20:10:03] OK    dashboard selesai (0 detik)
+[2026-12-11 20:10:03] OK    archive selesai (0 detik)
+[2026-12-11 20:10:03] WARN  backup gagal (exit 1), tidak fatal, pipeline lanjut
+[2026-12-11 20:10:03] ===== pipeline selesai dalam 2 detik (1 peringatan) =====
+[2026-12-11 20:14:24] ===== pipeline mulai =====
+[2026-12-11 20:14:26] OK    ambil selesai (2 detik)
+[2026-12-11 20:14:26] OK    transform selesai (0 detik)
+[2026-12-11 20:14:26] OK    summary selesai (0 detik)
+[2026-12-11 20:14:26] OK    dashboard selesai (0 detik)
+[2026-12-11 20:14:26] OK    archive selesai (0 detik)
+[2026-12-11 20:14:28] OK    backup selesai (2 detik)
+[2026-12-11 20:14:28] ===== pipeline selesai dalam 4 detik (0 peringatan) =====
+[2026-12-11 20:15:01] ===== pipeline mulai =====
+[2026-12-11 20:15:03] OK    ambil selesai (2 detik)
+[2026-12-11 20:15:03] OK    transform selesai (0 detik)
+[2026-12-11 20:15:03] OK    summary selesai (0 detik)
+[2026-12-11 20:15:03] OK    dashboard selesai (0 detik)
+[2026-12-11 20:15:03] OK    archive selesai (0 detik)
+[2026-12-11 20:15:04] OK    backup selesai (1 detik)
+[2026-12-11 20:15:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-11 20:20:01] ===== pipeline mulai =====
+[2026-12-11 20:20:03] OK    ambil selesai (2 detik)
+[2026-12-11 20:20:03] OK    transform selesai (0 detik)
+[2026-12-11 20:20:03] OK    summary selesai (0 detik)
+[2026-12-11 20:20:03] OK    dashboard selesai (0 detik)
+[2026-12-11 20:20:03] OK    archive selesai (0 detik)
+[2026-12-11 20:20:04] OK    backup selesai (1 detik)
+[2026-12-11 20:20:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
+[2026-12-12 17:25:01] ===== pipeline mulai =====
+[2026-12-12 17:25:03] OK    ambil selesai (2 detik)
+[2026-12-12 17:25:03] OK    transform selesai (0 detik)
+[2026-12-12 17:25:03] OK    summary selesai (0 detik)
+[2026-12-12 17:25:03] OK    dashboard selesai (0 detik)
+[2026-12-12 17:25:03] OK    archive selesai (0 detik)
+[2026-12-12 17:25:04] OK    backup selesai (1 detik)
+[2026-12-12 17:25:04] ===== pipeline selesai dalam 3 detik (0 peringatan) =====
