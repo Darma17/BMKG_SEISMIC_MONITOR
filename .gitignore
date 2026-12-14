@@ -1,5 +1,4 @@
-data/raw/
-lo
-gs/
+data/
+logs/
 *.tmp
 *.bak
