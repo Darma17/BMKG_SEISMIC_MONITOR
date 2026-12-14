@@ -18,20 +18,20 @@ SIMPAN_CSV=7
 mkdir -p "$BASE_DIR/logs"
 
 log() {
-    echo "[$(date '+%F %T')] $1" | tee -a "$LOG_FILE"
+    	echo "[$(date '+%F %T')] $1" | tee -a "$LOG_FILE"
 }
 
 tulis_status() {
-    if [ -d "$WEB_DIR" ] && [ -w "$WEB_DIR" ]; then
-        echo "$1 $(date '+%F %T')" > "$WEB_DIR/status.txt"
-        chmod 644 "$WEB_DIR/status.txt"
-    fi
+    	if [ -d "$WEB_DIR" ] && [ -w "$WEB_DIR" ]; then
+        	echo "$1 $(date '+%F %T')" > "$WEB_DIR/status.txt"
+        	chmod 644 "$WEB_DIR/status.txt"
+    	fi
 }
 
 gagal() {
-    log "ERROR $1"
-    tulis_status "GAGAL"
-    exit 1
+    	log "ERROR $1"
+    	tulis_status "GAGAL"
+    	exit 1
 }
 
 log "===== dashboard mulai ====="

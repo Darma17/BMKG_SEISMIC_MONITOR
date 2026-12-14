@@ -19,14 +19,14 @@ Proyek mata kuliah Workshop Sistem Operasi dan Jaringan: *End-to-End Automated D
 
 ```
 BMKG
-  | ingest.sh
+  | ambil.sh
   v
 data/raw/TANGGAL/*.json
   | transform.sh
   v
 data/clean/TANGGAL/gempa.csv ---- summary.sh ----> summary.txt
   |                                                    |
-  +----------------- make_dashboard.sh ----------------+
+  +----------------- dashboard.sh ----------------+
                           |
                           v
              /var/www/dashboard  (dilayani Apache)
@@ -43,14 +43,14 @@ Diuji pada Debian 13. Semua paket tersedia di repositori resmi Debian.
 | Paket Debian | Perintah | Dipakai oleh | Fungsi |
 |---|---|---|---|
 | bash | `bash` | semua script | interpreter |
-| curl | `curl` | `ingest.sh` | mengunduh data dari API |
-| jq | `jq` | `ingest.sh`, `transform.sh` | validasi dan pengolahan JSON |
-| netcat-openbsd | `nc` | `ingest.sh` | cek port server |
-| iputils-ping | `ping` | `ingest.sh` | cek konektivitas |
+| curl | `curl` | `ambil.sh` | mengunduh data dari API |
+| jq | `jq` | `ambil.sh`, `transform.sh` | validasi dan pengolahan JSON |
+| netcat-openbsd | `nc` | `ambil.sh` | cek port server |
+| iputils-ping | `ping` | `ambil.sh` | cek konektivitas |
 | coreutils | `date`, `sort`, `tail`, `cut`, `stat`, `du`, `mktemp`, `ln` | semua script | utilitas dasar |
-| mawk (bawaan) atau gawk | `awk` | `summary.sh`, `make_dashboard.sh` | statistik dan tabel |
-| sed dan grep | `sed`, `grep` | `make_dashboard.sh`, `backup.sh` | penyaring teks |
-| findutils | `find`, `xargs` | `make_dashboard.sh`, `backup.sh` | pencarian dan pembersihan file |
+| mawk (bawaan) atau gawk | `awk` | `summary.sh`, `dashboard.sh` | statistik dan tabel |
+| sed dan grep | `sed`, `grep` | `dashboard.sh`, `backup.sh` | penyaring teks |
+| findutils | `find`, `xargs` | `dashboard.sh`, `backup.sh` | pencarian dan pembersihan file |
 | tar dan gzip | `tar` | `archive.sh` | pengarsipan |
 | procps | `ps`, `top`, `free` | `pipeline.sh` | catatan resource |
 | util-linux | `flock` | `pipeline.sh` | mencegah eksekusi ganda |
@@ -87,10 +87,10 @@ mini_project/
 ├── hooks/
 │   └── post-merge          hook auto-deploy
 ├── scripts/
-│   ├── ingest.sh           tahap 1: tarik data dan access log
+│   ├── ambil.sh           tahap 1: tarik data dan access log
 │   ├── transform.sh        tahap 2: JSON menjadi CSV bersih
 │   ├── summary.sh          tahap 2: statistik ringkas
-│   ├── make_dashboard.sh   tahap 4: bangun halaman web
+│   ├── dashboard.sh   tahap 4: bangun halaman web
 │   ├── archive.sh          tahap 2: arsipkan data lama
 │   ├── backup.sh           tahap 3: rsync lewat SSH key
 │   └── pipeline.sh         tahap 3: orkestrasi, log, dan resource
@@ -190,7 +190,7 @@ Atau jalankan per tahap untuk pengujian:
 
 ```bash
 cd ~/mini_project/scripts
-./ingest.sh && ./transform.sh && ./summary.sh && ./make_dashboard.sh
+./ambil.sh && ./transform.sh && ./summary.sh && ./dashboard.sh
 ./archive.sh
 ./backup.sh
 ```
@@ -211,15 +211,15 @@ cat  /var/www/dashboard/status.txt
 
 | Script | Tugas | Hasil |
 |---|---|---|
-| `ingest.sh` | Cek alat dan jaringan, tarik tiga JSON BMKG (dengan validasi), salin access log Apache | `data/raw/TANGGAL/*.json`, `logs/ingest.log` |
+| `ambil.sh` | Cek alat dan jaringan, tarik tiga JSON BMKG (dengan validasi), salin access log Apache | `data/raw/TANGGAL/*.json`, `logs/ambil.log` |
 | `transform.sh` | Ubah JSON ke baris CSV, gabung dengan data hari itu, buang baris kembar, urutkan | `data/clean/TANGGAL/gempa.csv` |
 | `summary.sh` | Hitung jumlah gempa unik, magnitudo rata-rata, terbesar, terkecil, dan kedalaman rata-rata | `summary.txt` |
-| `make_dashboard.sh` | Salin CSV ke folder web, bangun `index.html` lewat heredoc, tulis status | `/var/www/dashboard/` |
+| `dashboard.sh` | Salin CSV ke folder web, bangun `index.html` lewat heredoc, tulis status | `/var/www/dashboard/` |
 | `archive.sh` | Bungkus folder tanggal berumur lebih dari 7 hari jadi tar.gz setelah diuji | `data/archive/*.tar.gz` |
 | `backup.sh` | Sinkronkan `clean` dan `archive` lewat rsync dan SSH key, lalu verifikasi | folder backup di tujuan |
 | `pipeline.sh` | Panggil semua langkah berurutan, catat log dan resource, cegah eksekusi ganda | `pipeline.log`, `resource.log`, `status.txt` |
 
-Langkah `ingest`, `transform`, `summary`, dan `make_dashboard` bersifat wajib: kalau gagal, pipeline berhenti dan status dashboard menjadi `GAGAL`. Langkah `archive` dan `backup` bersifat opsional: kegagalannya hanya dicatat sebagai peringatan.
+Langkah `ambil`, `transform`, `summary`, dan `dashboard` bersifat wajib: kalau gagal, pipeline berhenti dan status dashboard menjadi `GAGAL`. Langkah `archive` dan `backup` bersifat opsional: kegagalannya hanya dicatat sebagai peringatan.
 
 ## Format data
 
@@ -245,13 +245,13 @@ Nilai berikut dapat ditimpa lewat variabel lingkungan tanpa mengedit script, mis
 
 | Variabel | Script | Bawaan |
 |---|---|---|
-| `HOST`, `PORT`, `BASE_URL` | `ingest.sh` | `www.bmkg.go.id`, `443`, `https://www.bmkg.go.id/publik` |
-| `WEB_DIR` | `pipeline.sh`, `make_dashboard.sh` | `/var/www/dashboard` |
+| `HOST`, `PORT`, `BASE_URL` | `ambil.sh` | `www.bmkg.go.id`, `443`, `https://www.bmkg.go.id/publik` |
+| `WEB_DIR` | `pipeline.sh`, `dashboard.sh` | `/var/www/dashboard` |
 | `BACKUP_USER`, `BACKUP_HOST`, `BACKUP_PORT` | `backup.sh` | `backupuser`, `localhost`, `22` |
 | `BACKUP_DIR` | `backup.sh` | `/home/backupuser/backup_gempa` |
 | `SSH_KEY` | `backup.sh` | `~/.ssh/id_ed25519_backup` |
 
-Nilai yang diubah langsung di file: `UMUR_HARI` (bawaan 7) di `archive.sh`, dan `BATAS_MENIT` di `make_dashboard.sh` (batas usia status sebelum dashboard menandai BASI, disarankan sekitar tiga kali interval cron).
+Nilai yang diubah langsung di file: `UMUR_HARI` (bawaan 7) di `archive.sh`, dan `BATAS_MENIT` di `dashboard.sh` (batas usia status sebelum dashboard menandai BASI, disarankan sekitar tiga kali interval cron).
 
 ## Keamanan
 
@@ -287,7 +287,7 @@ Hook `hooks/post-merge` dipanggil Git setelah merge berhasil. Jika branch aktif 
 
 | Gejala | Penyebab | Solusi |
 |---|---|---|
-| `ingest.sh` mencatat HTTP 404 atau 403 | alamat endpoint berubah atau permintaan ditolak | cek `logs/ingest.log` dan file `error_*.txt` di folder raw, sesuaikan `BASE_URL` |
+| `ambil.sh` mencatat HTTP 404 atau 403 | alamat endpoint berubah atau permintaan ditolak | cek `logs/ambil.log` dan file `error_*.txt` di folder raw, sesuaikan `BASE_URL` |
 | `bukan JSON valid` | server membalas halaman HTML | periksa file `error_*.txt`, kurangi frekuensi permintaan, tunggu lalu coba lagi |
 | Dashboard menampilkan BASI | `status.txt` lebih tua dari batas | cek `crontab -l`, `systemctl status cron`, dan `logs/pipeline.log` |
 | Access log tidak tersalin | user belum di grup `adm` | `sudo usermod -aG adm $USER`, lalu login ulang |

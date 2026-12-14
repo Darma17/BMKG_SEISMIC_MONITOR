@@ -23,48 +23,48 @@ RSH="ssh ${SSH_OPTS[*]}"
 mkdir -p "$BASE_DIR/logs"
 
 log() {
-    echo "[$(date '+%F %T')] $1" | tee -a "$LOG_FILE"
+    	echo "[$(date '+%F %T')] $1" | tee -a "$LOG_FILE"
 }
 
 gagal() {
-    log "ERROR $1"
-    exit 1
+    	log "ERROR $1"
+    	exit 1
 }
 
 sinkron() {
-    local nama="$1"
-    local sumber="$DATA_DIR/$nama/"
-    local tujuan="$TARGET:$BACKUP_DIR/$nama/"
+    	local nama="$1"
+    	local sumber="$DATA_DIR/$nama/"
+    	local tujuan="$TARGET:$BACKUP_DIR/$nama/"
 
-    if [ ! -d "$sumber" ]; then
-        log "WARN  folder $sumber belum ada, dilewati"
-        return 0
-    fi
+    	if [ ! -d "$sumber" ]; then
+        	log "WARN  folder $sumber belum ada, dilewati"
+        	return 0
+    	fi
 
-    local hasil
-    if hasil=$(rsync -az --partial --stats -e "$RSH" "$sumber" "$tujuan" 2>&1); then
-        local baru
-        baru=$(echo "$hasil" | grep -E "^Number of (regular )?files transferred" | grep -oE '[0-9,.]+$' | head -1)
-        log "OK    $nama disinkronkan (${baru:-0} file baru atau berubah)"
-    else
-        log "ERROR rsync $nama gagal: $(echo "$hasil" | tail -2 | tr '\n' ' ')"
-        return 1
-    fi
+    	local hasil
+    	if hasil=$(rsync -az --partial --stats -e "$RSH" "$sumber" "$tujuan" 2>&1); then
+        	local baru
+        	baru=$(echo "$hasil" | grep -E "^Number of (regular )?files transferred" | grep -oE '[0-9,.]+$' | head -1)
+        	log "OK    $nama disinkronkan (${baru:-0} file baru atau berubah)"
+    	else
+        	log "ERROR rsync $nama gagal: $(echo "$hasil" | tail -2 | tr '\n' ' ')"
+        	return 1
+    	fi
 
-    local selisih
-    selisih=$(rsync -an --itemize-changes -e "$RSH" "$sumber" "$tujuan" 2>/dev/null | grep -c '^<f' || true)
-    if [ "${selisih:-0}" -gt 0 ]; then
-        log "WARN  verifikasi $nama: masih ada $selisih file yang belum sama di tujuan"
-        return 1
-    fi
-    log "OK    verifikasi $nama: isi sumber dan tujuan sama"
-    return 0
+    	local selisih
+    	selisih=$(rsync -an --itemize-changes -e "$RSH" "$sumber" "$tujuan" 2>/dev/null | grep -c '^<f' || true)
+    	if [ "${selisih:-0}" -gt 0 ]; then
+        	log "WARN  verifikasi $nama: masih ada $selisih file yang belum sama di tujuan"
+        	return 1
+    	fi
+    	log "OK    verifikasi $nama: isi sumber dan tujuan sama"
+    	return 0
 }
 
 log "===== backup mulai (tujuan: $TARGET:$BACKUP_DIR) ====="
 
 for alat in rsync ssh; do
-    command -v "$alat" >/dev/null 2>&1 || gagal "alat '$alat' belum terpasang"
+    	command -v "$alat" >/dev/null 2>&1 || gagal "alat '$alat' belum terpasang"
 done
 
 [ -r "$SSH_KEY" ] || gagal "kunci SSH $SSH_KEY tidak ditemukan, buat dulu dengan ssh-keygen"
@@ -75,15 +75,15 @@ log "OK    login SSH tanpa password berhasil"
 
 err=0
 for nama in clean archive; do
-    sinkron "$nama" || err=$((err + 1))
+    	sinkron "$nama" || err=$((err + 1))
 done
 
 total=$(ssh "${SSH_OPTS[@]}" "$TARGET" "find '$BACKUP_DIR' -type f | wc -l" 2>/dev/null || echo "?")
 log "INFO  total file di tujuan backup: $total"
 
 if [ "$err" -gt 0 ]; then
-    log "===== backup selesai dengan $err masalah ====="
-    exit 1
+    	log "===== backup selesai dengan $err masalah ====="
+    	exit 1
 fi
 
 log "===== backup selesai tanpa masalah ====="

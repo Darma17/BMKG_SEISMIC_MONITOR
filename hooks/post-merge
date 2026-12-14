@@ -11,6 +11,6 @@ if [ "$CABANG" = "main" ]; then
 	echo "[hook] merge ke main terdeteksi. menjalankan pipeline..."
 	echo "[$(date '+%F %T')] post-merge di main, pipeline dijalankan" >> "$ROOT/logs/hook.log"
 	bash "$ROOT/scripts/pipeline.sh" >> "$ROOT/logs/hook.log" 2>&1
-	echo "[hook] selesai, lihat logs/hook.log dan jalankan logs/pipeline.log
+	echo "[hook] selesai, lihat logs/hook.log dan jalankan logs/pipeline.log"
 fi
 
